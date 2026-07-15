@@ -2,12 +2,11 @@ from fastapi import FastAPI, HTTPException
 import pyodbc
 import pandas as pd
 import json
-import os
 
 app = FastAPI()
 
-SQL_SERVER = os.getenv("SQL_SERVER")
-DATABASE = os.getenv("DATABASE")
+SQL_SERVER = "yxtkwwpf7yzehmw5le26yntzam-s2o3x6z53alu3lvoimi7nhxq5u.datawarehouse.fabric.microsoft.com"
+DATABASE = "Dataverse_Data"
 
 def get_connection():
     return pyodbc.connect(
