@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pandas
+pyodbc
+azure-identity
+azure-core
+pyodbc
